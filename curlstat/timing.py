@@ -3,20 +3,20 @@
 import json
 from dataclasses import dataclass
 
-CURL_WRITE_OUT_TEMPLATE = json.dumps({
-    "url_effective": "%{url_effective}",
-    "http_code": %{http_code},
-    "time_namelookup": %{time_namelookup},
-    "time_connect": %{time_connect},
-    "time_appconnect": %{time_appconnect},
-    "time_starttransfer": %{time_starttransfer},
-    "time_total": %{time_total},
-    "size_download": %{size_download},
-    "speed_download": %{speed_download},
-    "ssl_verify_result": %{ssl_verify_result},
-    "num_redirects": %{num_redirects},
-    "redirect_url": "%{redirect_url}"
-})
+CURL_WRITE_OUT_TEMPLATE = '''{
+  "url_effective": "%{url_effective}",
+  "http_code": %{http_code},
+  "time_namelookup": %{time_namelookup},
+  "time_connect": %{time_connect},
+  "time_appconnect": %{time_appconnect},
+  "time_starttransfer": %{time_starttransfer},
+  "time_total": %{time_total},
+  "size_download": %{size_download},
+  "speed_download": %{speed_download},
+  "ssl_verify_result": %{ssl_verify_result},
+  "num_redirects": %{num_redirects},
+  "redirect_url": "%{redirect_url}"
+}'''
 
 
 @dataclass
